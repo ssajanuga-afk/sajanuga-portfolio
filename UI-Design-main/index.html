@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sajanuga Sivakaran - HDIT 2nd Year Student at SLIIT City Uni. Aspiring Web Developer Intern, PHP Full Stack Developer &amp; Software Engineer.">
+    <meta name="keywords" content="Sajanuga Sivakaran, portfolio, HDIT, SLIIT City Uni, PHP Full Stack Developer, Web Developer Intern, Software Engineering, Jaffna">
+    <meta name="author" content="Sajanuga Sivakaran">
+    <title>Sajanuga Sivakaran | Developer Portfolio</title>
+
+    <!-- Google Fonts with graceful system fallbacks -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="#home" class="skip-link">Skip to main content</a>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-wrapper">
+            <a href="#home" class="logo-section" aria-label="Sajanuga Sivakaran Home">
+                <span class="logo-cube" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2L3 7v10l9 5 9-5V7l-9-5z"/>
+                        <path d="M3 7l9 5 9-5"/>
+                        <path d="M12 12v10"/>
+                    </svg>
+                </span>
+                <span class="logo-text">Sajanuga<span class="logo-accent">.dev</span></span>
+            </a>
+
+            <nav aria-label="Primary Navigation">
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#featured-projects" class="nav-link">Featured</a></li>
+                    <li><a href="#academic-projects" class="nav-link">Academic</a></li>
+                    <li><a href="#cv" class="nav-link">CV</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-btn" id="theme-btn" type="button" aria-label="Toggle color theme" title="Toggle theme">
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                    </svg>
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="5"/>
+                        <line x1="12" y1="1" x2="12" y2="3"/>
+                        <line x1="12" y1="21" x2="12" y2="23"/>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                        <line x1="1" y1="12" x2="3" y2="12"/>
+                        <line x1="21" y1="12" x2="23" y2="12"/>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                    </svg>
+                </button>
+                <button class="hamburger-btn" id="hamburger-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-background" aria-hidden="true">
+                <div class="grid-floor"></div>
+                <div class="orb orb-1"></div>
+                <div class="orb orb-2"></div>
+                <div class="orb orb-3"></div>
+                <canvas id="particle-canvas"></canvas>
+            </div>
+
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="status-pill">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <span>Open to Internship Opportunities &bull; Jaffna, Sri Lanka</span>
+                    </div>
+
+                    <h1 class="hero-name">
+                        <span class="greeting">Hello, I'm</span>
+                        <span class="name-gradient">Sajanuga Sivakaran</span>
+                    </h1>
+
+                    <div class="typing-wrapper" aria-live="polite">
+                        <span class="typing-prefix">&gt;_</span>
+                        <span class="typing-text" id="typing-text">Web Developer Intern</span>
+                        <span class="typing-cursor" aria-hidden="true">|</span>
+                    </div>
+
+                    <p class="hero-description">
+                        2nd-year Higher Diploma in Information Technology (HDIT) student at SLIIT City Uni, focused on building clean full-stack web applications, Android modules, and solid software foundations.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#featured-projects" class="btn btn-primary">
+                            <span>Explore Projects</span>
+                            <svg class="btn-icon btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <line x1="5" y1="12" x2="19" y2="12"/>
+                                <polyline points="12 5 19 12 12 19"/>
+                            </svg>
+                        </a>
+                        <a href="assets/documents/Sajanuga-Sivakaran-CV.pdf" download="Sajanuga-Sivakaran-CV.pdf" class="btn btn-secondary js-cv-download">
+                            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                <polyline points="7 10 12 15 17 10"/>
+                                <line x1="12" y1="15" x2="12" y2="3"/>
+                            </svg>
+                            <span>Download My CV</span>
+                        </a>
+                        <a href="https://github.com/ssajanuga-afk" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" aria-label="GitHub profile">
+                            <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+                            </svg>
+                            <span>GitHub</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 3D Interactive Visual Centerpiece -->
+                <div class="hero-visual">
+                    <div class="hero-3d-stage" id="hero-3d-stage">
+                        <div class="orbital-ring ring-outer" aria-hidden="true"></div>
+                        <div class="orbital-ring ring-inner" aria-hidden="true"></div>
+
+                        <div class="cube-wrapper" aria-hidden="true">
+                            <div class="cube">
+                                <div class="cube-face front">PHP</div>
+                                <div class="cube-face back">SQL</div>
+                                <div class="cube-face right">JS</div>
+                                <div class="cube-face left">JAVA</div>
+                                <div class="cube-face top">API</div>
+                                <div class="cube-face bottom">CSS</div>
+                            </div>
+                        </div>
+
+                        <div class="code-window tilt-card" data-tilt-max="10">
+                            <div class="card-glare" aria-hidden="true"></div>
+                            <div class="window-header">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                                <span class="window-title">developer.profile.js</span>
+                            </div>
+                            <div class="code-content">
+                                <span class="code-line"><span class="code-keyword">const</span> <span class="code-var">developer</span> = {</span>
+                                <span class="code-line indent"><span class="code-prop">name</span>: <span class="code-string">"Sajanuga Sivakaran"</span>,</span>
+                                <span class="code-line indent"><span class="code-prop">location</span>: <span class="code-string">"Jaffna, Sri Lanka"</span>,</span>
+                                <span class="code-line indent"><span class="code-prop">program</span>: <span class="code-string">"HDIT &ndash; Year 2"</span>,</span>
+                                <span class="code-line indent"><span class="code-prop">institute</span>: <span class="code-string">"SLIIT City Uni"</span>,</span>
+                                <span class="code-line indent"><span class="code-prop">focus</span>: [</span>
+                                <span class="code-line indent-2"><span class="code-string">"PHP Full Stack"</span>,</span>
+                                <span class="code-line indent-2"><span class="code-string">"Web Development"</span>,</span>
+                                <span class="code-line indent-2"><span class="code-string">"Software Engineering"</span></span>
+                                <span class="code-line indent">],</span>
+                                <span class="code-line indent"><span class="code-prop">gpaTrend</span>: <span class="code-string">"2.61 &rarr; 3.17"</span></span>
+                                <span class="code-line">};</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+                <span>Scroll to explore</span>
+                <div class="scroll-mouse">
+                    <div class="scroll-dot"></div>
+                </div>
+            </a>
+        </section>
+
+        <!-- About Me Section -->
+        <section class="section about" id="about">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">01 / Profile</span>
+                    <h2>About Me</h2>
+                    <p>Driven by curiosity, continuous learning, and clean engineering</p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-card glass-card tilt-card reveal" data-tilt-max="6">
+                        <div class="card-glare" aria-hidden="true"></div>
+                        <h3>Who I Am</h3>
+                        <p>
+                            I am <strong>Sajanuga Sivakaran</strong>, a second-year Higher Diploma in Information Technology (HDIT) student at <strong>SLIIT City Uni</strong>, based in <strong>Jaffna, Sri Lanka</strong>.
+                        </p>
+                        <p>
+                            I enjoy turning practical problems into structured web and mobile applications using <strong>PHP, MySQL, JavaScript, Node.js, and Java</strong>. Through academic and collaborative projects, I am steadily sharpening my backend architecture, database design, authentication logic, and responsive UI skills.
+                        </p>
+                        <p>
+                            I am currently seeking opportunities as a <strong>Web Developer Intern</strong>, <strong>PHP Full Stack Developer</strong>, or <strong>Software Engineering Intern</strong> where I can contribute meaningfully while growing within an experienced engineering team.
+                        </p>
+                        <div class="about-actions">
+                            <a href="#contact" class="btn btn-primary btn-sm">Get In Touch</a>
+                            <a href="assets/documents/Sajanuga-Sivakaran-CV.pdf" download="Sajanuga-Sivakaran-CV.pdf" class="btn btn-secondary btn-sm js-cv-download">
+                                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                    <polyline points="7 10 12 15 17 10"/>
+                                    <line x1="12" y1="15" x2="12" y2="3"/>
+                                </svg>
+                                <span>Download My CV</span>
+                            </a>
+                            <a href="https://github.com/ssajanuga-afk" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">View GitHub</a>
+                        </div>
+                    </div>
+
+                    <div class="about-facts">
+                        <div class="fact-card glass-card tilt-card reveal" data-tilt-max="8">
+                            <div class="card-glare" aria-hidden="true"></div>
+                            <span class="fact-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </span>
+                            <div>
+                                <span class="fact-label">Location</span>
+                                <p class="fact-value">Jaffna, Sri Lanka</p>
+                            </div>
+                        </div>
+
+                        <div class="fact-card glass-card tilt-card reveal" data-tilt-max="8">
+                            <div class="card-glare" aria-hidden="true"></div>
+                            <span class="fact-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                            </span>
+                            <div>
+                                <span class="fact-label">Current Education</span>
+                                <p class="fact-value">HDIT, Year 2 &ndash; SLIIT City Uni</p>
+                            </div>
+                        </div>
+
+                        <div class="fact-card glass-card tilt-card reveal" data-tilt-max="8">
+                            <div class="card-glare" aria-hidden="true"></div>
+                            <span class="fact-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                            </span>
+                            <div>
+                                <span class="fact-label">Career Focus</span>
+                                <p class="fact-value">Web Dev Intern / PHP Full Stack / Software Eng</p>
+                            </div>
+                        </div>
+
+                        <div class="fact-card glass-card tilt-card reveal" data-tilt-max="8">
+                            <div class="card-glare" aria-hidden="true"></div>
+                            <span class="fact-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                            </span>
+                            <div>
+                                <span class="fact-label">Portfolio Snapshot</span>
+                                <p class="fact-value">3 Featured &amp; 5 Academic Projects</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Academic Performance Section -->
+        <section class="section education" id="education">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">02 / Academics</span>
+                    <h2>Education &amp; Academic Performance</h2>
+                    <p>Formal computing studies and measurable semester-over-semester growth</p>
+                </div>
+
+                <div class="education-layout">
+                    <!-- Education Timeline -->
+                    <div class="experience-timeline education-timeline reveal">
+                        <div class="timeline-item">
+                            <div class="timeline-marker" aria-hidden="true"></div>
+                            <div class="timeline-content glass-card tilt-card" data-tilt-max="6">
+                                <div class="card-glare" aria-hidden="true"></div>
+                                <span class="timeline-date">2nd Year &bull; Ongoing</span>
+                                <h3>Higher Diploma in Information Technology (HDIT)</h3>
+                                <p class="institution">SLIIT City Uni</p>
+                                <p>Building strong foundations across full-stack web development, object-oriented programming, database management, mobile app engineering, data structures, and computer networking.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-marker" aria-hidden="true"></div>
+                            <div class="timeline-content glass-card tilt-card" data-tilt-max="6">
+                                <div class="card-glare" aria-hidden="true"></div>
+                                <span class="timeline-date">Year 1 &bull; Semester 2</span>
+                                <h3>GPA Improvement: 3.17</h3>
+                                <p class="institution">Up +0.56 from Semester 1</p>
+                                <p>Strengthened consistency across coursework and hands-on programming modules, raising GPA from 2.61 to 3.17 through disciplined practice and project work.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-marker" aria-hidden="true"></div>
+                            <div class="timeline-content glass-card tilt-card" data-tilt-max="6">
+                                <div class="card-glare" aria-hidden="true"></div>
+                                <span class="timeline-date">Year 1 &bull; Semester 1</span>
+                                <h3>Foundation Semester: 2.61 GPA</h3>
+                                <p class="institution">HDIT Program Start</p>
+                                <p>Completed core introductory IT subjects and established the groundwork for subsequent software, web, and networking projects.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- GPA Visual Card -->
+                    <aside class="gpa-panel glass-card tilt-card reveal" data-tilt-max="5">
+                        <div class="card-glare" aria-hidden="true"></div>
+                        <div class="gpa-header">
+                            <h3>Academic GPA Progress</h3>
+                            <span class="trend-badge" aria-label="Upward GPA improvement of 0.56">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                                +0.56 Growth
+                            </span>
+                        </div>
+
+                        <div class="gpa-stats-row">
+                            <div class="gpa-stat-box">
+                                <span class="gpa-term">Year 1 &bull; Sem 1</span>
+                                <span class="gpa-value stat-gpa" data-target="2.61">0.00</span>
+                            </div>
+                            <div class="gpa-arrow" aria-hidden="true">&rarr;</div>
+                            <div class="gpa-stat-box highlight">
+                                <span class="gpa-term">Year 1 &bull; Sem 2</span>
+                                <span class="gpa-value stat-gpa" data-target="3.17">0.00</span>
+                            </div>
+                        </div>
+
+                        <div class="gpa-bars">
+                            <div class="gpa-bar-group">
+                                <div class="gpa-bar-label">
+                                    <span>Semester 1</span>
+                                    <span>2.61 / 4.00</span>
+                                </div>
+                                <div class="gpa-bar-track">
+                                    <div class="gpa-bar-fill" data-width="65.25%"></div>
+                                </div>
+                            </div>
+
+                            <div class="gpa-bar-group">
+                                <div class="gpa-bar-label">
+                                    <span>Semester 2</span>
+                                    <span class="text-primary">3.17 / 4.00</span>
+                                </div>
+                                <div class="gpa-bar-track">
+                                    <div class="gpa-bar-fill gpa-bar-fill-active" data-width="79.25%"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Clean SVG Trajectory Chart -->
+                        <div class="gpa-chart-wrap" aria-hidden="true">
+                            <svg class="gpa-chart" viewBox="0 0 320 120" fill="none">
+                                <defs>
+                                    <linearGradient id="gpaArea" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="#00b4ff" stop-opacity="0.38"/>
+                                        <stop offset="100%" stop-color="#00b4ff" stop-opacity="0.02"/>
+                                    </linearGradient>
+                                </defs>
+                                <line x1="28" y1="20" x2="292" y2="20" stroke="rgba(0,180,255,0.12)" stroke-dasharray="4 4"/>
+                                <line x1="28" y1="55" x2="292" y2="55" stroke="rgba(0,180,255,0.12)" stroke-dasharray="4 4"/>
+                                <line x1="28" y1="90" x2="292" y2="90" stroke="rgba(0,180,255,0.18)"/>
+                                <path d="M 76 62 L 244 34 L 244 90 L 76 90 Z" fill="url(#gpaArea)"/>
+                                <path class="gpa-line" d="M 76 62 L 244 34" stroke="#00d4ff" stroke-width="3" stroke-linecap="round"/>
+                                <circle cx="76" cy="62" r="6" fill="#050811" stroke="#38bdf8" stroke-width="2.5"/>
+                                <circle cx="244" cy="34" r="7" fill="#00d4ff" stroke="#ffffff" stroke-width="2"/>
+                                <text x="76" y="48" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="JetBrains Mono, monospace">2.61</text>
+                                <text x="244" y="21" text-anchor="middle" fill="#00d4ff" font-size="12" font-weight="700" font-family="JetBrains Mono, monospace">3.17</text>
+                                <text x="76" y="109" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="Inter, sans-serif">Y1 Sem 1</text>
+                                <text x="244" y="109" text-anchor="middle" fill="#e2e8f0" font-size="10" font-family="Inter, sans-serif">Y1 Sem 2</text>
+                            </svg>
+                        </div>
+
+                        <p class="gpa-note">Displayed on a 4.00 scale based on Year 1 academic results.</p>
+                    </aside>
+                </div>
+
+                <!-- Honest Portfolio Metrics Row -->
+                <div class="stats stats-compact">
+                    <div class="stat-card glass-card tilt-card reveal" data-tilt-max="8">
+                        <div class="card-glare" aria-hidden="true"></div>
+                        <div class="stat-number" data-target="3" data-suffix="">0</div>
+                        <p>Featured Projects</p>
+                    </div>
+                    <div class="stat-card glass-card tilt-card reveal" data-tilt-max="8">
+                        <div class="card-glare" aria-hidden="true"></div>
+                        <div class="stat-number" data-target="5" data-suffix="">0</div>
+                        <p>Academic Projects</p>
+                    </div>
+                    <div class="stat-card glass-card tilt-card reveal" data-tilt-max="8">
+                        <div class="card-glare" aria-hidden="true"></div>
+                        <div class="stat-number" data-target="2" data-suffix="nd Yr">0</div>
+                        <p>HDIT Student</p>
+                    </div>
+                    <div class="stat-card glass-card tilt-card reveal" data-tilt-max="8">
+                        <div class="card-glare" aria-hidden="true"></div>
+                        <div class="stat-number stat-static">3.17</div>
+                        <p>Latest Semester GPA</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section class="section skills" id="skills">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">03 / Capabilities</span>
+                    <h2>Technical Skills</h2>
+                    <p>Languages, frameworks, databases, and tools applied across my projects</p>
+                </div>
+
+                <div class="skills-container">
+                    <div class="skill-category glass-card tilt-card reveal" data-tilt-max="6">
+                        <div class="card-glare" aria-hidden="true"></div>
+                        <div class="skill-cat-header">
+                            <span class="skill-cat-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                            </span>
+                            <h3>Frontend &amp; UI</h3>
+                        </div>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <div class="skill-meta"><span>HTML5 &amp; CSS3</span><span class="skill-level">Strong</span></div>
+                                <div class="skill-bar"><div class="skill-fill" data-width="85%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta"><span>JavaScript</span><span class="skill-level">Hands-on</span></div>
+                                <div class="skill-bar"><div class="skill-fill" data-width="76%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta"><span>Bootstrap 5</span><span class="skill-level">Hands-on</span></div>
+                                <div class="skill-bar"><div class="skill-fill" data-width="80%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta"><span>jQuery &amp; AJAX</span><span class="skill-level">Applied</span></div>
+                                <div class="skill-bar"><div class="skill-fill" data-width="68%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta"><span>Figma (UI/UX Prototype)</span><span class="skill-level">Applied</span></div>
+                                <div class="skill-bar"><div class="skill-fill" data-width="72%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category glass-card tilt-card reveal" data-tilt-max="6">
+                        <div class="card-glare" aria-hidden="true"></div>
+                        <div class="skill-cat-header">
+                            <span class="skill-cat-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+                            </span>
+                            <h3>Backend &amp; Mobile</h3>
+                        </div>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <div class="skill-meta"><span>PHP</span><span class="skill-level">Strong</span></div>
+                                <div class="skill-bar"><div class="skill-fill" data-width="82%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta"><span>Java</span><span class="skill-level">Hands-on</span></div>
+                                <div class="skill-bar"><div class="skill-fill" data-width="75%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta"><span>Android Studio</span><span class="skill-level">Applied</span></div>
+                                <div class="skill-bar"><div class="skill-fill" data-width="70%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta"><span>Node.js &amp; Express.js</span><span class="skill-level">Applied</span></div>
+                                <div class="skill-bar"><div class="skill-fill" data-width="66%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta"><span>REST APIs</span><span class="skill-level">Applied</span></div>
+                                <div class="skill-bar"><div class="skill-fill" data-width="72%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category glass-card tilt-card reveal" data-tilt-max="6">
+                        <div class="card-glare" aria-hidden="true"></div>
+                        <div class="skill-cat-header">
+                            <span class="skill-cat-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+                            </span>
+                            <h3>Databases &amp; Foundations</h3>
+                        </div>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <div class="skill-meta"><span>MySQL</span><span class="skill-level">Hands-on</span></div>
+                                <div class="skill-bar"><div class="skill-fill" data-width="78%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta"><span>SQLite</span><span class="skill-level">Applied</span></div>
+                                <div class="skill-bar"><div class="skill-fill" data-width="70%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta"><span>MongoDB</span><span class="skill-level">Applied</span></div>
+                                <div class="skill-bar"><div class="skill-fill" data-width="64%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta"><span>Data Structures &amp; Algorithms</span><span class="skill-level">Coursework</span></div>
+                                <div class="skill-bar"><div class="skill-fill" data-width="72%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta"><span>Cisco Packet Tracer</span><span class="skill-level">Coursework</span></div>
+                                <div class="skill-bar"><div class="skill-fill" data-width="74%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Compact Technology Cloud -->
+                <div class="tech-ribbon reveal" aria-label="Additional tools and concepts">
+                    <span class="tech-pill">Git &amp; GitHub</span>
+                    <span class="tech-pill">RBAC</span>
+                    <span class="tech-pill">PIN Security</span>
+                    <span class="tech-pill">QR Generation</span>
+                    <span class="tech-pill">VLANs</span>
+                    <span class="tech-pill">OSPF</span>
+                    <span class="tech-pill">Inter-VLAN Routing</span>
+                    <span class="tech-pill">ACLs</span>
+                    <span class="tech-pill">DHCP</span>
+                    <span class="tech-pill">Hash Table</span>
+                    <span class="tech-pill">Binary Search Tree</span>
+                    <span class="tech-pill">Heap</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects Section (Clearly Separated) -->
+        <section class="section projects featured-projects" id="featured-projects">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">04 / Spotlight</span>
+                    <h2>Featured Projects</h2>
+                    <p>Highlighted full-stack web and Android application work</p>
+                </div>
+
+                <div class="featured-grid">
+                    <!-- Featured Project 1: BuyVerse.lk -->
+                    <article class="project-card featured-card glass-card tilt-card reveal" data-tilt-max="6" data-project-id="buyverse">
+                        <div class="card-glare" aria-hidden="true"></div>
+                        <div class="project-image">
+                            <img src="assets/placeholders/buyverse-placeholder.png" alt="BuyVerse.lk e-commerce website placeholder preview" loading="lazy">
+                            <span class="project-badge badge-web">Full Stack Web</span>
+                            <div class="project-overlay">
+                                <button type="button" class="overlay-btn js-open-project" data-project-id="buyverse">View Details</button>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-title-row">
+                                <h3>BuyVerse.lk</h3>
+                                <span class="project-sub-label">E-Commerce Website</span>
+                            </div>
+                            <p>
+                                Database-driven e-commerce web application developed with PHP, MySQL, HTML, CSS, and JavaScript, featuring product browsing, shopping workflows, and structured backend data handling.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">PHP</span>
+                                <span class="tag">MySQL</span>
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">JavaScript</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/ssajanuga-afk/BuyVerse-Ecommerce-Website" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                    <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                                    <span>GitHub</span>
+                                </a>
+                                <button type="button" class="btn btn-secondary btn-sm js-open-project" data-project-id="buyverse">Details</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Featured Project 2: Event Management System -->
+                    <article class="project-card featured-card glass-card tilt-card reveal" data-tilt-max="6" data-project-id="event-management">
+                        <div class="card-glare" aria-hidden="true"></div>
+                        <div class="project-image">
+                            <img src="assets/placeholders/event-mgmt-placeholder.png" alt="Event Management System placeholder preview" loading="lazy">
+                            <span class="project-badge badge-web">Full Stack Web</span>
+                            <div class="project-overlay">
+                                <button type="button" class="overlay-btn js-open-project" data-project-id="event-management">View Details</button>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-title-row">
+                                <h3>Event Management System</h3>
+                                <span class="project-sub-label">Web Application</span>
+                            </div>
+                            <p>
+                                Full-stack PHP and MySQL web application designed to organize, manage, and display events cleanly with a responsive HTML, CSS, and JavaScript interface.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">PHP</span>
+                                <span class="tag">MySQL</span>
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">JavaScript</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/ssajanuga-afk/Event-Management-System" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                    <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                                    <span>GitHub</span>
+                                </a>
+                                <button type="button" class="btn btn-secondary btn-sm js-open-project" data-project-id="event-management">Details</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Featured Project 3: Smart Shop Manager -->
+                    <article class="project-card featured-card featured-card-wide glass-card tilt-card reveal" data-tilt-max="5" data-project-id="smart-shop">
+                        <div class="card-glare" aria-hidden="true"></div>
+                        <div class="project-image">
+                            <img src="assets/placeholders/smart-shop.png" alt="Smart Shop Manager Android application placeholder preview" loading="lazy">
+                            <span class="project-badge">Android App</span>
+                            <div class="project-overlay">
+                                <button type="button" class="overlay-btn js-open-project" data-project-id="smart-shop">View Details</button>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-title-row">
+                                <h3>Smart Shop Manager</h3>
+                                <span class="project-sub-label">Android Application &bull; Android Studio</span>
+                            </div>
+                            <p class="contribution-intro">
+                                A feature-rich Android application developed using Java, Android Studio, SQLite, and REST APIs. The application includes staff authentication, secure PIN management, role-based access control, product management, POS operations, sales tracking, and financial reporting.
+                            </p>
+                            <p class="contribution-heading"><strong>Key Contributions:</strong></p>
+                            <ul class="contribution-list">
+                                <li>Staff Sign-in</li>
+                                <li>PIN Security</li>
+                                <li>Role-Based Access Control</li>
+                                <li>Staff Account Management</li>
+                                <li>Logout and Account Switching</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span class="tag">Java</span>
+                                <span class="tag">Android Studio</span>
+                                <span class="tag">SQLite</span>
+                                <span class="tag">REST API</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/ssajanuga-afk/smart-shop-menagment" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                    <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                                    <span>GitHub</span>
+                                </a>
+                                <button type="button" class="btn btn-secondary btn-sm js-open-project" data-project-id="smart-shop">View Details</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Academic Projects Section (Clearly Separated) -->
+        <section class="section projects academic-projects" id="academic-projects">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">05 / Coursework</span>
+                    <h2>Academic Projects</h2>
+                    <p>University labs and coursework covering full-stack APIs, networking, algorithms, UI/UX, and front-end development</p>
+                </div>
+
+                <!-- Preserved Filter System -->
+                <div class="projects-filter reveal" role="tablist" aria-label="Filter academic projects">
+                    <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All (5)</button>
+                    <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web &amp; Full Stack</button>
+                    <button type="button" class="filter-btn" data-filter="networking" role="tab" aria-selected="false">Networking</button>
+                    <button type="button" class="filter-btn" data-filter="dsa" role="tab" aria-selected="false">DSA &amp; Java</button>
+                    <button type="button" class="filter-btn" data-filter="design" role="tab" aria-selected="false">UI/UX</button>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Academic Project 1: Fuel QR Registration System -->
+                    <article class="project-card glass-card tilt-card reveal" data-category="web" data-tilt-max="7" data-project-id="fuel-qr">
+                        <div class="card-glare" aria-hidden="true"></div>
+                        <div class="project-image">
+                            <img src="assets/placeholders/fuel-qr-placeholder.png" alt="Fuel QR Registration System placeholder preview" loading="lazy">
+                            <span class="project-badge">Web &amp; Full Stack</span>
+                            <div class="project-overlay">
+                                <button type="button" class="overlay-btn js-open-project" data-project-id="fuel-qr">View Details</button>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Fuel QR Registration System</h3>
+                            <p>Includes vehicle registration, REST API operations, and QR code generation using a Node.js, Express.js, MongoDB, and Mongoose backend.</p>
+                            <div class="project-tags">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">Bootstrap 5</span>
+                                <span class="tag">jQuery</span>
+                                <span class="tag">AJAX</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">Express.js</span>
+                                <span class="tag">MongoDB</span>
+                                <span class="tag">Mongoose</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/ssajanuga-afk/Fuel-QR-Registration-System" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                    <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                                    <span>GitHub</span>
+                                </a>
+                                <button type="button" class="btn btn-secondary btn-sm js-open-project" data-project-id="fuel-qr">Details</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Academic Project 2: Secure Multi-Site Network Design -->
+                    <article class="project-card glass-card tilt-card reveal" data-category="networking" data-tilt-max="7" data-project-id="network-design">
+                        <div class="card-glare" aria-hidden="true"></div>
+                        <div class="project-image">
+                            <img src="assets/placeholders/network-design.png" alt="Secure Multi-Site Network Design placeholder diagram" loading="lazy">
+                            <span class="project-badge">Networking</span>
+                            <div class="project-overlay">
+                                <button type="button" class="overlay-btn js-open-project" data-project-id="network-design">View Details</button>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Secure Multi-Site Network Design</h3>
+                            <p>A secure multi-site enterprise network design project built in Cisco Packet Tracer featuring VLANs, inter-VLAN routing, OSPF, DHCP, and ACLs.</p>
+                            <div class="project-tags">
+                                <span class="tag">Cisco Packet Tracer</span>
+                                <span class="tag">VLANs</span>
+                                <span class="tag">Inter-VLAN Routing</span>
+                                <span class="tag">OSPF</span>
+                                <span class="tag">DHCP</span>
+                                <span class="tag">ACLs</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/ssajanuga-afk/Cisco-Multi-Site-Network-Design" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                    <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                                    <span>GitHub</span>
+                                </a>
+                                <button type="button" class="btn btn-secondary btn-sm js-open-project" data-project-id="network-design">Details</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Academic Project 3: Java Data Structures & Algorithms -->
+                    <article class="project-card glass-card tilt-card reveal" data-category="dsa" data-tilt-max="7" data-project-id="java-dsa">
+                        <div class="card-glare" aria-hidden="true"></div>
+                        <div class="project-image">
+                            <img src="assets/placeholders/java-dsa.png" alt="Java Data Structures and Algorithms placeholder graphic" loading="lazy">
+                            <span class="project-badge">DSA &amp; Java</span>
+                            <div class="project-overlay">
+                                <button type="button" class="overlay-btn js-open-project" data-project-id="java-dsa">View Details</button>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Java Data Structures &amp; Algorithms</h3>
+                            <p>Core computer science implementations covering Linked Lists, Stack, Queue, Hash Table, Binary Search Tree (BST), Heap, Graphs, Trees, Hash Map, Hash Table, Binary Search Tree, and Heap data structures in Java. 
+                                Developed and implemented the project using Apache NetBeans IDE.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Java</span>
+                                <span class="tag">Hash Table</span>
+                                <span class="tag">Binary Search Tree</span>
+                                <span class="tag">Heap</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/ssajanuga-afk/DSA" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                    <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                                    <span>GitHub</span>
+                                </a>
+                                <button type="button" class="btn btn-secondary btn-sm js-open-project" data-project-id="java-dsa">Details</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Academic Project 4: UBuy – UI/UX Prototype -->
+                    <article class="project-card glass-card tilt-card reveal" data-category="design" data-tilt-max="7" data-project-id="ubuy">
+                        <div class="card-glare" aria-hidden="true"></div>
+                        <div class="project-image">
+                            <img src="assets/placeholders/ubuy.png" alt="UBuy e-commerce UI/UX prototype placeholder preview" loading="lazy">
+                            <span class="project-badge">UI/UX</span>
+                            <div class="project-overlay">
+                                <button type="button" class="overlay-btn js-open-project" data-project-id="ubuy">View Details</button>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>UBuy &ndash; E-Commerce UI/UX Prototype</h3>
+                            <p>High-fidelity e-commerce website UI/UX prototype created using Figma Make, focusing on layout hierarchy and shopping flow clarity. Developed and implemented the project using Figma.</p>
+                            <div class="project-tags">
+                                <span class="tag">Figma</span>
+                                <span class="tag">Figma Make</span>
+                                <span class="tag">UI/UX Design</span>
+                            </div>
+                            <div class="project-actions">
+                                <button type="button" class="btn btn-secondary btn-sm js-open-project" data-project-id="ubuy">Details</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Academic Project 5: LearnHub – Learning Platform -->
+                    <article class="project-card glass-card tilt-card reveal" data-category="web" data-tilt-max="7" data-project-id="learnhub">
+                        <div class="card-glare" aria-hidden="true"></div>
+                        <div class="project-image">
+                            <img src="assets/placeholders/learnhub.png" alt="LearnHub Learning Platform placeholder preview" loading="lazy">
+                            <span class="project-badge">Web &amp; Front-End</span>
+                            <div class="project-overlay">
+                                <button type="button" class="overlay-btn js-open-project" data-project-id="learnhub">View Details</button>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>LearnHub &ndash; Learning Platform</h3>
+                            <p>A frontend-focused academic project featuring a responsive course enrollment page and client-side form interactions, without backend or real payment functionality.</p>
+                            <div class="project-tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">Bootstrap 5</span>
+                                <span class="tag">JavaScript</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/ssajanuga-afk/LearnHub-Learning-Platform" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                    <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                                    <span>GitHub</span>
+                                </a>
+                                <button type="button" class="btn btn-secondary btn-sm js-open-project" data-project-id="learnhub">Details</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CV Download Section -->
+        <section class="section cv-section" id="cv">
+            <div class="container">
+                <div class="cv-card glass-card tilt-card reveal" data-tilt-max="4">
+                    <div class="card-glare" aria-hidden="true"></div>
+                    <div class="cv-content">
+                        <span class="section-eyebrow">06 / Curriculum Vitae</span>
+                        <h2>Download My CV</h2>
+                        <p>
+                            Looking for a concise summary of my education, academic progress, technical stack, and project contributions? Access my latest CV or request an up-to-date copy directly via email.
+                        </p>
+                        <div class="cv-meta-tags">
+                            <span class="tech-pill">HDIT Year 2 &ndash; SLIIT City Uni</span>
+                            <span class="tech-pill">GPA: 2.61 &rarr; 3.17</span>
+                            <span class="tech-pill">Internship Ready</span>
+                        </div>
+                    </div>
+                    <div class="cv-actions">
+                        <a href="assets/documents/Sajanuga-Sivakaran-CV.pdf" download="Sajanuga-Sivakaran-CV.pdf" class="btn btn-primary btn-lg js-cv-download">
+                            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                <polyline points="7 10 12 15 17 10"/>
+                                <line x1="12" y1="15" x2="12" y2="3"/>
+                            </svg>
+                            <span>Download My CV</span>
+                        </a>
+                        <a href="mailto:ssajuga@gmail.com?subject=CV%20Request%20-%20Sajanuga%20Sivakaran" class="btn btn-secondary">
+                            Request via Email
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact" id="contact">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">07 / Connect</span>
+                    <h2>Let's Connect</h2>
+                    <p>Interested in an internship, collaboration, or discussing a project? Reach out directly.</p>
+                </div>
+
+                <div class="contact-container">
+                    <div class="contact-info glass-card tilt-card reveal" data-tilt-max="5">
+                        <div class="card-glare" aria-hidden="true"></div>
+                        <h3>Contact Details</h3>
+                        <p class="contact-lead">
+                            Available for Web Developer Intern, PHP Full Stack Developer, and Software Engineering internship opportunities.
+                        </p>
+
+                        <div class="contact-item">
+                            <span class="contact-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            </span>
+                            <div class="contact-detail-body">
+                                <p class="contact-label">Email</p>
+                                <div class="email-row">
+                                    <a href="mailto:ssajuga@gmail.com" class="contact-value">ssajuga@gmail.com</a>
+                                    <button type="button" class="copy-btn" id="copy-email-btn" aria-label="Copy email address" title="Copy email">Copy</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <span class="contact-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </span>
+                            <div>
+                                <p class="contact-label">Location</p>
+                                <p class="contact-value">Jaffna, Sri Lanka</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <span class="contact-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                            </span>
+                            <div>
+                                <p class="contact-label">GitHub</p>
+                                <a href="https://github.com/ssajanuga-afk" target="_blank" rel="noopener noreferrer" class="contact-value">github.com/ssajanuga-afk</a>
+                            </div>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="https://github.com/ssajanuga-afk" target="_blank" rel="noopener noreferrer" class="social-pill">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                                <span>GitHub</span>
+                            </a>
+                            <a href="mailto:ssajuga@gmail.com" class="social-pill">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                                <span>Email Me</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <form class="contact-form glass-card reveal" id="contact-form" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" placeholder="Your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="Internship inquiry or project collaboration" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn">
+                            <span>Send Message via Email App</span>
+                            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <line x1="22" y1="2" x2="11" y2="13"/>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                            </svg>
+                        </button>
+                        <p class="form-hint">Opens your default email client pre-addressed to <strong>ssajuga@gmail.com</strong>.</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <span class="logo-text">Sajanuga<span class="logo-accent">.dev</span></span>
+                <p>HDIT 2nd Year Student &bull; SLIIT City Uni &bull; Jaffna, Sri Lanka</p>
+            </div>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#featured-projects">Featured</a>
+                <a href="#academic-projects">Academic</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year">2026</span> Sajanuga Sivakaran. Built with HTML, CSS &amp; Vanilla JavaScript.</p>
+                <a href="https://github.com/ssajanuga-afk" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Details Modal -->
+    <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+        <div class="modal-dialog glass-card">
+            <button type="button" class="modal-close" id="project-modal-close" aria-label="Close project details">&times;</button>
+            <div class="modal-media">
+                <img id="modal-image" src="assets/placeholders/buyverse-placeholder.png" alt="Project placeholder preview">
+                <span class="project-badge" id="modal-badge">Project</span>
+            </div>
+            <div class="modal-body">
+                <h3 id="modal-title">Project Title</h3>
+                <p class="modal-subtitle" id="modal-subtitle"></p>
+                <p id="modal-description"></p>
+                <div class="modal-highlights-wrap" id="modal-highlights-wrap" hidden>
+                    <h4 id="modal-highlights-title">Highlights</h4>
+                    <ul class="contribution-list" id="modal-highlights"></ul>
+                </div>
+                <div class="project-tags" id="modal-tags"></div>
+                <div class="modal-actions" id="modal-actions"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CV Download Status Modal (No Fake CV Generated) -->
+    <div class="modal-backdrop" id="cv-modal" role="dialog" aria-modal="true" aria-labelledby="cv-modal-title" hidden>
+        <div class="modal-dialog modal-dialog-sm glass-card">
+            <button type="button" class="modal-close" id="cv-modal-close" aria-label="Close CV dialog">&times;</button>
+            <div class="modal-body">
+                <span class="section-eyebrow">Curriculum Vitae</span>
+                <h3 id="cv-modal-title">CV File Not Attached Yet</h3>
+                <p>
+                    To keep everything authentic, no placeholder or generated CV file has been attached. You can request my latest official CV directly by email.
+                </p>
+                <div class="cv-note-box">
+                    <strong>Portfolio owner tip:</strong> Place your real PDF at <code>assets/Sajanuga-Sivakaran-CV.pdf</code> and set <code>CV_AVAILABLE = true</code> in <code>script.js</code> to enable instant one-click downloads.
+                </div>
+                <div class="modal-actions">
+                    <a href="mailto:ssajuga@gmail.com?subject=CV%20Request%20-%20Sajanuga%20Sivakaran" class="btn btn-primary btn-sm">Request CV via Email</a>
+                    <button type="button" class="btn btn-secondary btn-sm" id="cv-modal-done">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
