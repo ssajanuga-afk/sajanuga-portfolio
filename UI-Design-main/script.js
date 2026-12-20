@@ -125,7 +125,7 @@ const PROJECT_DATA = {
             'Heap'
         ],
         tags: ['Java', 'Hash Table', 'Binary Search Tree', 'Heap'],
-        github: null
+        github: 'https://github.com/ssajanuga-afk/DSA'
     },
     ubuy: {
         title: 'UBuy – E-Commerce Website UI/UX Prototype',
