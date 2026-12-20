@@ -33,6 +33,6 @@ I am an HDIT student at SLIIT City Uni, aspiring to become a Software Engineer a
 ## Contact
 - Email: ssajuga@gmail.com
 - GitHub: https://github.com/ssajanuga-afk
--Portfolio: https://ssajanuga-afk.github.io/sajanuga-portfolio/
+-Portfolio: https://github.com/ssajanuga-afk/sajanuga-portfolio.git
 
 Thank you for visiting my portfolio!
